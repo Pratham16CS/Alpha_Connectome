@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ML Artifacts (DO NOT COMMIT THESE)
+checkpoints/
+*.pt
+*.onnx
+*.npz
+
+# Data
+datasets/
+*.parquet
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

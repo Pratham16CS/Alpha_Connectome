@@ -117,8 +117,3 @@ python code/verify_parity.py \
 2. **Beware of Silent Inference Bugs**: A subtle difference in `NaN` sanitization order between training and inference caused a measurable ~0.003 score drop. Rigorous, automated parity checking is non-negotiable in production ML.
 3. **Distribution Shift is Real**: A persistent ~0.025 gap between local validation and the hidden test set highlights the inherent challenge of temporal drift in financial microstructure data. Robust normalization and SWA are the best defenses.
 4. **Measure the Target Environment**: Never extrapolate inference runtime from a development machine. Optimizing for the actual deployment hardware's throughput profile is critical to avoiding timeout failures.
-
----
-
-## 📄 License
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
